@@ -1,0 +1,67 @@
+# 依赖
+node_modules/
+.pnpm-store/
+vendor/
+
+# 构建产物
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# 测试与评测产物
+coverage/
+.nyc_output/
+*.lcov
+# 评测报告由 msan_skill/evals/reports/.gitignore 统一忽略
+
+# 缓存
+.cache/
+.turbo/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.npm/
+.yarn/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 日志与临时文件
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+tmp/
+temp/
+
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 编辑器与 IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# 操作系统
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# 本地工具与工作区状态
+.trae/
+.workbuddy/
+.claude/

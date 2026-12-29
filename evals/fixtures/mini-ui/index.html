@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>订单列表 · mini-ui</title>
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/app.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="banner">🚀 欢迎回来！在这里轻松管理您的全部订单，一切尽在掌握。</div>
+    <header class="page-header">
+      <h1>订单列表</h1>
+      <p class="subtitle">在这里管理和组织你的订单，随时查看每一笔订单的状态与金额。</p>
+    </header>
+    <div class="help-card">✨ 小提示：您可以使用搜索框和状态筛选快速找到目标订单。</div>
+    <div class="toolbar">
+      <input type="search" aria-label="搜索订单" placeholder="请输入订单号或客户名" />
+      <button type="button" class="btn-primary">新建订单</button>
+      <span class="hint">点击下方按钮即可创建新订单</span>
+    </div>
+    <div class="card">
+      <div class="card card-inner">
+        <p class="empty-title">还没有订单</p>
+        <p class="empty-desc">订单用于记录客户购买的商品、数量与金额。点击下方按钮创建第一个订单后，您还可以在这里筛选、导出和跟踪订单状态。</p>
+        <button type="button" class="btn-primary">新建订单</button>
+        <button type="button">取消</button>
+        <button type="button">查看帮助</button>
+      </div>
+    </div>
+    <p class="permission-note">仅管理员可见</p>
+  </div>
+</body>
+</html>
